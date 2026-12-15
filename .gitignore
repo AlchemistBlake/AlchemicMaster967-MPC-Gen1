@@ -1,0 +1,6 @@
+dist_gen1_armhf/
+dist_gen2_aarch64/
+*.zip
+*.so
+*.o
+.DS_Store

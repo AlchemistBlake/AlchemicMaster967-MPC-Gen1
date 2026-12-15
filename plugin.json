@@ -1,0 +1,19 @@
+{
+  "name": "Alchemic Master 967",
+  "manufacturer": "Allcorn Systems",
+  "uid": "AM96",
+  "version": "3.3.0",
+  "category": "Effect",
+  "binary": "AlchemicMaster967.so",
+  "shortName": "AlchMstr967",
+  "knobs": [
+    { "index": 12, "label": "Warmth" },
+    { "index": 13, "label": "Crisp" },
+    { "index": 29, "label": "LimPush" }
+  ],
+  "shiftKnobs": [
+    { "index": 6,  "label": "96.7Hz" },
+    { "index": 24, "label": "MSWidth" },
+    { "index": 30, "label": "Ceiling" }
+  ]
+}

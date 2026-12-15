@@ -1,0 +1,93 @@
+{
+  "theme": {
+    "background": "#0D0F14",
+    "panel": "#161A23",
+    "accent": "#D4AF37",
+    "text": "#ECEFF4"
+  },
+  "qlinkGroups": "columns",
+  "pages": [
+    {
+      "title": "96.70 Hz GRID & TONE",
+      "columns": [
+        {
+          "header": "SURGICAL I/O",
+          "controls": [
+            { "param": 0, "widget": "knob", "label": "Out Trim" },
+            { "param": 1, "widget": "knob", "label": "In Drive" },
+            { "param": 2, "widget": "knob", "label": "Surg HPF" },
+            { "param": 3, "widget": "knob", "label": "Surg LPF" }
+          ]
+        },
+        {
+          "header": "SUB FOUNDATION",
+          "controls": [
+            { "param": 4, "widget": "knob",   "label": "48.35 Hz" },
+            { "param": 5, "widget": "knob",   "label": "72.53 Hz" },
+            { "param": 6, "widget": "knob",   "label": "96.70 Hz" },
+            { "param": 7, "widget": "switch", "label": "+6dB Law" }
+          ]
+        },
+        {
+          "header": "VOX & AIR GRID",
+          "controls": [
+            { "param": 8,  "widget": "knob", "label": "193.4 Hz" },
+            { "param": 9,  "widget": "knob", "label": "290.1 Hz" },
+            { "param": 10, "widget": "knob", "label": "2.71 kHz" },
+            { "param": 11, "widget": "knob", "label": "11.6 kHz" }
+          ]
+        },
+        {
+          "header": "NL2DSP & DE-ESS",
+          "controls": [
+            { "param": 12, "widget": "knob", "label": "Warmth" },
+            { "param": 13, "widget": "knob", "label": "Crispness" },
+            { "param": 14, "widget": "knob", "label": "7.25k Thr" },
+            { "param": 15, "widget": "knob", "label": "DeEss Amt" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "DYNAMICS, SPACE & CALP",
+      "columns": [
+        {
+          "header": "3-BAND & NY GLUE",
+          "controls": [
+            { "param": 16, "widget": "knob", "label": "Low Comp" },
+            { "param": 17, "widget": "knob", "label": "Mid Comp" },
+            { "param": 18, "widget": "knob", "label": "High Comp" },
+            { "param": 19, "widget": "knob", "label": "NY Crush" }
+          ]
+        },
+        {
+          "header": "TUBE / TAPE 2X",
+          "controls": [
+            { "param": 20, "widget": "knob", "label": "Exc Drive" },
+            { "param": 21, "widget": "knob", "label": "Tube/Tape" },
+            { "param": 22, "widget": "knob", "label": "Focus Hz" },
+            { "param": 23, "widget": "knob", "label": "Exc Mix" }
+          ]
+        },
+        {
+          "header": "M/S & SG-RIR ROOM",
+          "controls": [
+            { "param": 24, "widget": "knob", "label": "M/S Width" },
+            { "param": 25, "widget": "knob", "label": "Mono Hz" },
+            { "param": 26, "widget": "knob", "label": "Room Size" },
+            { "param": 27, "widget": "knob", "label": "Room Mix" }
+          ]
+        },
+        {
+          "header": "CALP & TRUE-PEAK",
+          "controls": [
+            { "param": 28, "widget": "knob",   "overlay": "menu", "label": "CALP LUFS" },
+            { "param": 29, "widget": "knob",   "label": "Lim Push" },
+            { "param": 30, "widget": "knob",   "label": "TP Ceil" },
+            { "param": 31, "widget": "switch", "label": "Bypass" }
+          ]
+        }
+      ]
+    }
+  ]
+}
