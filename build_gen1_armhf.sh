@@ -30,7 +30,7 @@ COMMON_FLAGS=(
 
 echo "[1/4] Compiling Gen 1 (32-bit armhf | Rockchip RK3288 Cortex-A17 NEON | glibc 2.31)..."
 zig c++ -target arm-linux-gnueabihf.2.31 \
-  -mcpu=cortex_a17+neon_vfpv4 \
+  -mcpu=cortex_a17 \
   "${COMMON_FLAGS[@]}" \
   src/AlchemicMaster967.cpp \
   -o "${OUT_GEN1}/${BIN_NAME}"
